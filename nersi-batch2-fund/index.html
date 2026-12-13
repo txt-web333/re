@@ -1110,52 +1110,40 @@ const messages = [
     "#38BDF8","#FB923C","#4ADE80","#C084FC","#F97316","#2DD4BF"];
  
    const TOP_COMMENTS = [
-  "Just claimed my N50,000 Batch 2 support funds 🔥",
-  "Is this still working? I need that money asap",
-  "thank you Nersi 👏",
-  "Just registered, when will the ₦50k drop into my account?",
-  "This is the best campaign  offer I've seen this year!",
-  "Who else just got credited? Let me know 👀",
-  "Tinubu no dey carry last! Claiming mine now",
-  "Is the offer still open for people outside Lagos?",
-  "Just finished the registration, fingers crossed 🤞",
-  "₦50,000 from the Nersi? Count me in!",
-  "This is pure love for the people. Thank you mr. president!",
-  "How long does it take for the money to reflect?",
-  "I shared with my family, we all claiming today 😂",
-  "Limited slots ke? I'm not missing this one",
-  "Best decision I made today was clicking that link",
-  "Nice one thank you Nersi 🙌",
-  "Can confirm it works, just received mine!",
-  "Anyone from Lagos or Abuja claiming too?",
-  "This is how governments should celebrate with the people",
-  "Just did it in less than 1 minute. Super easy!"
-];
+     "I just received my ₦50,000 NERSI funds! Thank you Federal Government ❤️",
+    "Just completed my NERSI application. And i got mine instantly 🙏",
+    "My brother received his ₦50,000 NERSI funds yesterday. This is real!",
+    "Who else is applying for the ₦50,000 NERSI funds, Apply fast.🔥",
+    "I received my NERSI alert this morning. Thanks for this initiative!",
+    "Congratulations to the Federal Government. Such a beautiful way to support Nigerians 🎉",
+    "I have shared with all my WhatsApp groups. my withdraw is processing.",
+    "I got my ₦50,000 NERSI funds. God bless the Federal Government!",
+    "This NERSI fund is making so many Nigerians smile. ❤️",
+    "Just finished my NERSI verification. Fingers crossed 🤞",
+    "My friend received ₦50,000 today. I hope I'm next!",
+    "Thank you Federal Government for always supporting Nigerians across the country.",
+    "I can't believe this is happening. Applied for NERSI successfully!",
+    "Can bank customers apply too? I just submitted my NERSI application.",
+    "Good luck everyone! Hope we all get our ₦50,000 NERSI funds."
+  ];
+
+  const REPLIES = [
+    "Congratulations! I just got my ₦50,000 NERSI funds too. 🎉",
+    "Yes, it's available for every Nigerian with a valid bank account and NIN.",
+    "I received my NERSI funds after completing the verification.",
+    "Same here! Wishing everyone good luck 🙏",
+    "I got my ₦50,000 NERSI alert yesterday.",
+    "I hope I get my ₦50,000 NERSI funds 🤞",
+    "Thanks for confirming. I'm applying now.",
+    "I just shared to my WhatsApp groups too ",
+    "Congratulations to the Federal Government ❤️",
+    "This is one of the best government support programmes this year.",
+    "Can't wait to receive my NERSI funds. Good luck everyone! 🔥"
+  ];
  
-const REPLIES = [
-  "Same here, just got mine credited 🔥",
-  "Yes it's still working, hurry before it closes!",
-  "It reflected in less than 10 minutes for me",
-  "I can confirm, just received the ₦50k",
-  "Do it now, slots are finishing fast",
-  "I'm from Lagos and it worked perfectly",
-  "Just tagged my people, everybody should claim",
-  "True talk, my president dey try for us",
-  "I was doubting at first but it came through",
-  "Already shared in my WhatsApp group",
-  "Yes o, even people outside Lagos are collecting",
-  "Just finished mine too, waiting for alert",
-  "This is the kind of free support we like!",
-  "Don't sleep on this one, claim immediately",
-  "I got mine + my wife's. Double win 😂"
-];
- 
-  // Expected image filenames — drop matching files into an "images/" folder
-  // next to this page and they'll load automatically. Until then a clean
-  // placeholder box is shown instead of a broken image icon.
-    const COMMENT_IMAGE_SLOTS = [
-    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggMMU2ZLpQwcJYDW4V01Jc0Bn8Z9-0fbFJtm17KI_dHUVa_5dXUKP23lIOK8rFMa2URHUy_X9SW784Bg8Aej81KrE98vD8pn4G5guPtdj3iQMlkFj3vkwQtN8XbTF2-pcp00VaWZoWl-TT2_EWpmbW9LFU65NLj_UxRGzvYMUr972uUR140mOqLk6Oeuk8/s439/1000601834.gif","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggMMU2ZLpQwcJYDW4V01Jc0Bn8Z9-0fbFJtm17KI_dHUVa_5dXUKP23lIOK8rFMa2URHUy_X9SW784Bg8Aej81KrE98vD8pn4G5guPtdj3iQMlkFj3vkwQtN8XbTF2-pcp00VaWZoWl-TT2_EWpmbW9LFU65NLj_UxRGzvYMUr972uUR140mOqLk6Oeuk8/s439/1000601834.gif","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggMMU2ZLpQwcJYDW4V01Jc0Bn8Z9-0fbFJtm17KI_dHUVa_5dXUKP23lIOK8rFMa2URHUy_X9SW784Bg8Aej81KrE98vD8pn4G5guPtdj3iQMlkFj3vkwQtN8XbTF2-pcp00VaWZoWl-TT2_EWpmbW9LFU65NLj_UxRGzvYMUr972uUR140mOqLk6Oeuk8/s439/1000601834.gif",
-    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggMMU2ZLpQwcJYDW4V01Jc0Bn8Z9-0fbFJtm17KI_dHUVa_5dXUKP23lIOK8rFMa2URHUy_X9SW784Bg8Aej81KrE98vD8pn4G5guPtdj3iQMlkFj3vkwQtN8XbTF2-pcp00VaWZoWl-TT2_EWpmbW9LFU65NLj_UxRGzvYMUr972uUR140mOqLk6Oeuk8/s439/1000601834.gif","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggMMU2ZLpQwcJYDW4V01Jc0Bn8Z9-0fbFJtm17KI_dHUVa_5dXUKP23lIOK8rFMa2URHUy_X9SW784Bg8Aej81KrE98vD8pn4G5guPtdj3iQMlkFj3vkwQtN8XbTF2-pcp00VaWZoWl-TT2_EWpmbW9LFU65NLj_UxRGzvYMUr972uUR140mOqLk6Oeuk8/s439/1000601834.gif","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggMMU2ZLpQwcJYDW4V01Jc0Bn8Z9-0fbFJtm17KI_dHUVa_5dXUKP23lIOK8rFMa2URHUy_X9SW784Bg8Aej81KrE98vD8pn4G5guPtdj3iQMlkFj3vkwQtN8XbTF2-pcp00VaWZoWl-TT2_EWpmbW9LFU65NLj_UxRGzvYMUr972uUR140mOqLk6Oeuk8/s439/1000601834.gif"
+  const COMMENT_IMAGE_SLOTS = [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwbnyCVM-f53L0V-K7VKPid7yKRA7Fxz5CxvT22E85uNs7zBpF2eWWa4oauZMjILeOSwwjcrig96F8U4IWdixL1epmtFyQ0MXqqcfi6K8hpFwRuZE5nU0Ckp2m8kjNEL8aqTnWZm2NEKKu7HAsShL0acRN7_19RuDKctcMRLj7R7NGynRq7iwEL34_Za78/s1600/IMG_5799.jpg","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglIAk8cWZPqgMlZpgzhhPk1MNJVkQ3aqWjRAOCLR_1aBvcIrxJDiYarcxiuxrjR08xuFzRzafylTGZ7-l32hc3yBuAcoQ-rCk-73Nu-Y9bdRhI-ljCszhGXOFY1GLPyUIPQW4NEle9GnM93f2mKLsIQBXv3NsxR_Dm8dYnEgrz10GMSeuioYmQtEwKeJo/s1297/1000624390.png","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwbnyCVM-f53L0V-K7VKPid7yKRA7Fxz5CxvT22E85uNs7zBpF2eWWa4oauZMjILeOSwwjcrig96F8U4IWdixL1epmtFyQ0MXqqcfi6K8hpFwRuZE5nU0Ckp2m8kjNEL8aqTnWZm2NEKKu7HAsShL0acRN7_19RuDKctcMRLj7R7NGynRq7iwEL34_Za78/s1600/IMG_5799.jpg",
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglIAk8cWZPqgMlZpgzhhPk1MNJVkQ3aqWjRAOCLR_1aBvcIrxJDiYarcxiuxrjR08xuFzRzafylTGZ7-l32hc3yBuAcoQ-rCk-73Nu-Y9bdRhI-ljCszhGXOFY1GLPyUIPQW4NEle9GnM93f2mKLsIQBXv3NsxR_Dm8dYnEgrz10GMSeuioYmQtEwKeJo/s1297/1000624390.png","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwbnyCVM-f53L0V-K7VKPid7yKRA7Fxz5CxvT22E85uNs7zBpF2eWWa4oauZMjILeOSwwjcrig96F8U4IWdixL1epmtFyQ0MXqqcfi6K8hpFwRuZE5nU0Ckp2m8kjNEL8aqTnWZm2NEKKu7HAsShL0acRN7_19RuDKctcMRLj7R7NGynRq7iwEL34_Za78/s1600/IMG_5799.jpg","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglIAk8cWZPqgMlZpgzhhPk1MNJVkQ3aqWjRAOCLR_1aBvcIrxJDiYarcxiuxrjR08xuFzRzafylTGZ7-l32hc3yBuAcoQ-rCk-73Nu-Y9bdRhI-ljCszhGXOFY1GLPyUIPQW4NEle9GnM93f2mKLsIQBXv3NsxR_Dm8dYnEgrz10GMSeuioYmQtEwKeJo/s1297/1000624390.png"
   ];
  
   const commentsEl = document.getElementById('flcComments');
